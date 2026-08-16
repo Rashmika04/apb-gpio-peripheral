@@ -1,0 +1,5 @@
+*_sim
+*.vcd
+.DS_Store
+.vscode/
+
